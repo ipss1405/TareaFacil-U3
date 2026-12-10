@@ -26,8 +26,8 @@ En Windows, usa `gradlew.bat assembleDebug` dentro de `android`.
 
 - [Abrir la aplicación web](https://ipss1405.github.io/TareaFacil-U3/app/). Las rutas usan el fragmento, por ejemplo `/app/#/login`, para permitir recargas y enlaces directos.
 - Ejecuta `npm run build:pages` para generar el sitio en `docs/app/`. El dashboard sigue en `docs/index.html`.
-- El registro con Firebase y el acceso a Supabase son pasos distintos. La sincronización remota requiere que Firebase emita un token con el claim `role: authenticated`. La asignación es administrativa y el usuario debe volver a iniciar sesión si su token anterior aún no contiene el claim.
-- Cámara, selección de archivos, ubicación y persistencia sin conexión dependen del navegador y sus permisos. Los datos locales de una sesión privada desaparecen al cerrarla. Las pruebas Appium y el APK corresponden a Android.
+- El registro web no asigna claims personalizados. Durante la comprobación del despliegue, Supabase aceptó las operaciones de una cuenta nueva aunque su token de Firebase no incluía el claim personalizado `role: authenticated`. Si el entorno requiere ese claim, se asigna con Firebase Admin y se refleja tras renovar el token.
+- Cámara, selección de archivos, ubicación y persistencia sin conexión dependen del navegador y sus permisos. Los datos locales de una sesión privada desaparecen al cerrarla. La carga inicial de esta versión web requiere conexión. Las pruebas Appium y el APK corresponden a Android.
 
 ## Entrega
 
