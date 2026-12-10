@@ -6,6 +6,7 @@ import { supabaseConfig } from './supabase.config';
 
 export const environment = {
   production: false,
+  useHashRouting: false,
   supabase: supabaseConfig
 };
 

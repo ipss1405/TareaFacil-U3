@@ -59,6 +59,16 @@
               ],
               "outputHashing": "all"
             },
+            "pages": {
+              "baseHref": "/TareaFacil-U3/app/",
+              "outputPath": { "base": "docs/app", "browser": "" },
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.pages.ts"
+                }
+              ]
+            },
             "development": {
               "optimization": false,
               "extractLicenses": false,
